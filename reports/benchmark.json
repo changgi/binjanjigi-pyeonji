@@ -1,0 +1,281 @@
+{
+ "schema": "benchmark-report.v1",
+ "project": "binjanjigi-pyeonji",
+ "generated_at": "2026-12-29T16:29:06",
+ "meta": {
+  "letters": 3,
+  "blanks": 12,
+  "candidates_per_blank": 3,
+  "repeat_runs": 7,
+  "identical_across_runs": true,
+  "note": "가상 편지 3통·빈칸 12곳 내부 실측 — 실사용자 수 아님. 소요 시간은 TIME_MODEL 가정에 따른 모델값. 고증 아님."
+ },
+ "systems": {
+  "before": {
+   "label": "단순 규칙 — 문맥 없이 현대어 최빈 조사 '이' 하나로 채워 본다",
+   "top_k_hits": 0,
+   "top_k_recall_pct": 0.0,
+   "top1_hits": 0,
+   "top1_recall_pct": 0.0,
+   "mrr": 0.0,
+   "evidence_hits": 0,
+   "evidence_pct": 0.0,
+   "time_sec": 1800,
+   "time_min": 30.0
+  },
+  "after": {
+   "label": "빈칸지기 — 빈칸 클릭 → 후보 3안·근거 유형·신뢰도·읽기 돋보기",
+   "top_k_hits": 12,
+   "top_k_recall_pct": 100.0,
+   "top1_hits": 9,
+   "top1_recall_pct": 75.0,
+   "mrr": 0.861,
+   "evidence_hits": 12,
+   "evidence_pct": 100.0,
+   "time_sec": 180,
+   "time_min": 3.0
+  }
+ },
+ "deltas": {
+  "top_k_gain_pct": 100.0,
+  "top1_gain_pct": 75.0,
+  "mrr_gain": 0.861,
+  "time_saved_sec": 1620,
+  "time_saved_min": 27.0,
+  "time_reduction_pct": 90.0,
+  "time_ratio": 10.0
+ },
+ "time_model": {
+  "before": [
+   {
+    "label": "빈칸 12곳 문맥 찾아 읽기 (12 × 90초)",
+    "seconds": 1080
+   },
+   {
+    "label": "옛 표기·사전 확인 (12 × 45초)",
+    "seconds": 540
+   },
+   {
+    "label": "한 곳씩 판단해 적기 (12 × 15초)",
+    "seconds": 180
+   }
+  ],
+  "after": [
+   {
+    "label": "빈칸 12곳 눌러 후보·근거 확인 (12 × 12초)",
+    "seconds": 144
+   },
+   {
+    "label": "읽기 돋보기로 원문 훑기 · 정리",
+    "seconds": 36
+   }
+  ],
+  "note": "곳별 초는 가정한 모델값이다(실제 후손이 읽는 시간을 초시계로 잰 값 아님)."
+ },
+ "rows": [
+  {
+   "id": "L1-B1",
+   "gold": "곡",
+   "rank": 1,
+   "top3": [
+    "곡",
+    "감",
+    "갱"
+   ],
+   "top1_hit": true,
+   "top3_hit": true,
+   "evidence": "관용구·투식",
+   "expert_evidence": "관용구·투식",
+   "evidence_hit": true,
+   "before_guess": "이",
+   "before_hit": false
+  },
+  {
+   "id": "L1-B2",
+   "gold": "뎐",
+   "rank": 1,
+   "top3": [
+    "뎐",
+    "집",
+    "전"
+   ],
+   "top1_hit": true,
+   "top3_hit": true,
+   "evidence": "시대 표기",
+   "expert_evidence": "시대 표기",
+   "evidence_hit": true,
+   "before_guess": "이",
+   "before_hit": false
+  },
+  {
+   "id": "L1-B3",
+   "gold": "돌",
+   "rank": 1,
+   "top3": [
+    "돌",
+    "석",
+    "복"
+   ],
+   "top1_hit": true,
+   "top3_hit": true,
+   "evidence": "인명",
+   "expert_evidence": "인명",
+   "evidence_hit": true,
+   "before_guess": "이",
+   "before_hit": false
+  },
+  {
+   "id": "L1-B4",
+   "gold": "급",
+   "rank": 2,
+   "top3": [
+    "빨",
+    "급",
+    "속"
+   ],
+   "top1_hit": false,
+   "top3_hit": true,
+   "evidence": "관용구·투식",
+   "expert_evidence": "관용구·투식",
+   "evidence_hit": true,
+   "before_guess": "이",
+   "before_hit": false
+  },
+  {
+   "id": "L2-B5",
+   "gold": "삼",
+   "rank": 1,
+   "top3": [
+    "삼",
+    "씀",
+    "슘"
+   ],
+   "top1_hit": true,
+   "top3_hit": true,
+   "evidence": "시대 표기",
+   "expert_evidence": "시대 표기",
+   "evidence_hit": true,
+   "before_guess": "이",
+   "before_hit": false
+  },
+  {
+   "id": "L2-B6",
+   "gold": "나",
+   "rank": 1,
+   "top3": [
+    "나",
+    "원",
+    "사"
+   ],
+   "top1_hit": true,
+   "top3_hit": true,
+   "evidence": "시대 표기",
+   "expert_evidence": "시대 표기",
+   "evidence_hit": true,
+   "before_guess": "이",
+   "before_hit": false
+  },
+  {
+   "id": "L2-B7",
+   "gold": "댁",
+   "rank": 1,
+   "top3": [
+    "댁",
+    "집",
+    "택"
+   ],
+   "top1_hit": true,
+   "top3_hit": true,
+   "evidence": "문맥",
+   "expert_evidence": "문맥",
+   "evidence_hit": true,
+   "before_guess": "이",
+   "before_hit": false
+  },
+  {
+   "id": "L2-B8",
+   "gold": "병",
+   "rank": 2,
+   "top3": [
+    "탈",
+    "병",
+    "고"
+   ],
+   "top1_hit": false,
+   "top3_hit": true,
+   "evidence": "관용구·투식",
+   "expert_evidence": "관용구·투식",
+   "evidence_hit": true,
+   "before_guess": "이",
+   "before_hit": false
+  },
+  {
+   "id": "L3-B9",
+   "gold": "편",
+   "rank": 1,
+   "top3": [
+    "편",
+    "글",
+    "서"
+   ],
+   "top1_hit": true,
+   "top3_hit": true,
+   "evidence": "문맥",
+   "expert_evidence": "문맥",
+   "evidence_hit": true,
+   "before_guess": "이",
+   "before_hit": false
+  },
+  {
+   "id": "L3-B10",
+   "gold": "서",
+   "rank": 1,
+   "top3": [
+    "서",
+    "써",
+    "선"
+   ],
+   "top1_hit": true,
+   "top3_hit": true,
+   "evidence": "시대 표기",
+   "expert_evidence": "시대 표기",
+   "evidence_hit": true,
+   "before_guess": "이",
+   "before_hit": false
+  },
+  {
+   "id": "L3-B11",
+   "gold": "옷",
+   "rank": 1,
+   "top3": [
+    "옷",
+    "겉",
+    "속"
+   ],
+   "top1_hit": true,
+   "top3_hit": true,
+   "evidence": "문맥",
+   "expert_evidence": "문맥",
+   "evidence_hit": true,
+   "before_guess": "이",
+   "before_hit": false
+  },
+  {
+   "id": "L3-B12",
+   "gold": "산",
+   "rank": 3,
+   "top3": [
+    "길",
+    "들",
+    "산"
+   ],
+   "top1_hit": false,
+   "top3_hit": true,
+   "evidence": "문맥",
+   "expert_evidence": "문맥",
+   "evidence_hit": true,
+   "before_guess": "이",
+   "before_hit": false
+  }
+ ]
+}

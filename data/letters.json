@@ -1,0 +1,450 @@
+{
+ "meta": {
+  "title": "빈칸지기 — 가상 한글 편지 3통 · 빈칸 12곳",
+  "note": "편지 본문·인물·지명은 모두 가상 샘플이다(실제 고문서 아님). 원문 □는 덮지 않고 후보·근거·신뢰도의 가설 층만 낸다.",
+  "today": "2026-12-29",
+  "letters": 3,
+  "blanks": 12,
+  "principles": [
+   "원문 □는 지우거나 덮지 않는다 — 추정은 가설 층에만 표시한다.",
+   "모든 후보에는 근거 유형·신뢰도·'미확정 참고용' 경고를 붙인다.",
+   "신뢰도 '높음'도 확정이 아니다 — 원문 이미지 대조와 사람 검토가 필요하다."
+  ],
+  "evidence_types": [
+   "관용구·투식",
+   "시대 표기",
+   "문맥",
+   "인명"
+  ]
+ },
+ "letters": [
+  {
+   "id": "L1",
+   "title": "큰집 어른께",
+   "date": "1934년 9월 12일 (음력)",
+   "from": "경북 안동",
+   "to": "서울 큰집",
+   "summary": "가뭄으로 추수가 흉년이 든 해, 서울 큰집에 겨울 옷과 안부를 전하는 편지.",
+   "paragraphs": [
+    "큰집 어른 보시옵소서. 올해는 가뭄이 들어 ⟦L1-B1⟧식이 작년의 절반도 못 되옵니다.",
+    "아범은 서울로 가서 품을 팔고, 한 달에 두어 번씩 ⟦L1-B2⟧에 다녀오옵니다.",
+    "큰아들 ⟦L1-B3⟧이는 봄에 장가를 가옵니다.",
+    "날이 차오니 ⟦L1-B4⟧히 겨울 옷을 보내 주시옵소서."
+   ]
+  },
+  {
+   "id": "L2",
+   "title": "동생에게 보내는 답장",
+   "date": "1936년 3월 2일",
+   "from": "서울",
+   "to": "경북 안동",
+   "summary": "부모님 안부와 고을 어른의 배려를 전하고, 장인어른 댁에 다녀올 일을 알리는 답장.",
+   "paragraphs": [
+    "동생의 편지 잘 보았소. 부모님 말⟦L2-B5⟧은 날마다 듣고 있소.",
+    "고을 ⟦L2-B6⟧리께서도 우리 집안을 잘 보아 주신다 하오니 마음을 놓으시오.",
+    "장인어른 ⟦L2-B7⟧에 다녀올 일이 있사오니 허락하여 주시오.",
+    "여름이 오니 ⟦L2-B8⟧이 없도록 조심하시오."
+   ]
+  },
+  {
+   "id": "L3",
+   "title": "손자에게",
+   "date": "1948년 11월 20일",
+   "from": "경북 안동",
+   "to": "서울",
+   "summary": "손자의 편지와 글씨를 칭찬하고, 겨울 옷과 내년 봄 산행을 약속하는 편지.",
+   "paragraphs": [
+    "손자야, 네가 보낸 ⟦L3-B9⟧지는 잘 받았다. 글씨가 많이 늘었다.",
+    "네 아버지는 벌⟦L3-B10⟧ 서울에 도착하셨다.",
+    "겨울이 오니 ⟦L3-B11⟧을 두껍게 입으라.",
+    "내년 봄에는 함께 ⟦L3-B12⟧에 올라가자."
+   ]
+  }
+ ],
+ "blanks": [
+  {
+   "id": "L1-B1",
+   "letter": "L1",
+   "index": 1,
+   "sentence": "올해는 가뭄이 들어 □식이 작년의 절반도 못 되옵니다.",
+   "gold": "곡",
+   "expert_evidence": "관용구·투식",
+   "candidates": [
+    {
+     "rank": 1,
+     "text": "곡",
+     "evidence_type": "관용구·투식",
+     "evidence": "'곡식'이 굳어진 투식. 같은 편지 아래 '곡식 창고'라는 구절과 맞물린다.",
+     "confidence": "높음"
+    },
+    {
+     "rank": 2,
+     "text": "감",
+     "evidence_type": "문맥",
+     "evidence": "'감식(減食)'으로 읽으면 이 문장이 어색해진다.",
+     "confidence": "낮음"
+    },
+    {
+     "rank": 3,
+     "text": "갱",
+     "evidence_type": "문맥",
+     "evidence": "'갱식'이라는 말은 이 시대 편지에 쓰이지 않는다.",
+     "confidence": "낮음"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "L1-B2",
+   "letter": "L1",
+   "index": 2,
+   "sentence": "아범은 서울로 가서 품을 팔고, 한 달에 두어 번씩 □에 다녀오옵니다.",
+   "gold": "뎐",
+   "expert_evidence": "시대 표기",
+   "candidates": [
+    {
+     "rank": 1,
+     "text": "뎐",
+     "evidence_type": "시대 표기",
+     "evidence": "1930년대 편지의 옛 표기. 현대어 '전(집)'에 해당하며, 아래 '아래뎐'이라는 표기도 함께 나온다.",
+     "confidence": "높음"
+    },
+    {
+     "rank": 2,
+     "text": "집",
+     "evidence_type": "문맥",
+     "evidence": "뜻은 통하지만 이 시대 편지에는 '뎐'으로 적는다.",
+     "confidence": "중간"
+    },
+    {
+     "rank": 3,
+     "text": "전",
+     "evidence_type": "시대 표기",
+     "evidence": "현대 표기. 원문의 옛 표기와 맞지 않는다.",
+     "confidence": "낮음"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "L1-B3",
+   "letter": "L1",
+   "index": 3,
+   "sentence": "큰아들 □이는 봄에 장가를 가옵니다.",
+   "gold": "돌",
+   "expert_evidence": "인명",
+   "candidates": [
+    {
+     "rank": 1,
+     "text": "돌",
+     "evidence_type": "인명",
+     "evidence": "봉투 겉면에 '큰아들 돌이'라고 적혀 있어 사람 이름의 첫 글자로 읽는다.",
+     "confidence": "높음"
+    },
+    {
+     "rank": 2,
+     "text": "석",
+     "evidence_type": "인명",
+     "evidence": "'석이'도 흔한 이름이지만 이 편지에는 '돌'이 반복된다.",
+     "confidence": "낮음"
+    },
+    {
+     "rank": 3,
+     "text": "복",
+     "evidence_type": "인명",
+     "evidence": "'복이'는 다른 집안 이름으로 보인다.",
+     "confidence": "낮음"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "L1-B4",
+   "letter": "L1",
+   "index": 4,
+   "sentence": "날이 차오니 □히 겨울 옷을 보내 주시옵소서.",
+   "gold": "급",
+   "expert_evidence": "관용구·투식",
+   "candidates": [
+    {
+     "rank": 1,
+     "text": "빨",
+     "evidence_type": "관용구·투식",
+     "evidence": "'빨리'는 입말이고 이 시기 편지에는 '급히'가 더 자주 보인다.",
+     "confidence": "낮음"
+    },
+    {
+     "rank": 2,
+     "text": "급",
+     "evidence_type": "관용구·투식",
+     "evidence": "'급히'는 '서둘러'라는 뜻의 투식. 뒤의 '보내 주시옵소서'와 짝을 이룬다.",
+     "confidence": "높음"
+    },
+    {
+     "rank": 3,
+     "text": "속",
+     "evidence_type": "관용구·투식",
+     "evidence": "'속히'도 쓰지만 '속'으로 적은 예는 드물다.",
+     "confidence": "낮음"
+    }
+   ],
+   "rank": 2
+  },
+  {
+   "id": "L2-B5",
+   "letter": "L2",
+   "index": 5,
+   "sentence": "부모님 말□은 날마다 듣고 있소.",
+   "gold": "삼",
+   "expert_evidence": "시대 표기",
+   "candidates": [
+    {
+     "rank": 1,
+     "text": "삼",
+     "evidence_type": "시대 표기",
+     "evidence": "옛 표기 '말삼'은 현대어 '말씀'에 해당한다. 아래아가 사라진 뒤 '삼'으로 굳었다.",
+     "confidence": "높음"
+    },
+    {
+     "rank": 2,
+     "text": "씀",
+     "evidence_type": "시대 표기",
+     "evidence": "현대 표기. 이 편지의 다른 낱말('벌서', '뎐')과 시대가 맞지 않는다.",
+     "confidence": "중간"
+    },
+    {
+     "rank": 3,
+     "text": "슘",
+     "evidence_type": "시대 표기",
+     "evidence": "'말슘'으로 적은 예도 있으나 이 편지에는 '삼'으로 보인다.",
+     "confidence": "낮음"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "L2-B6",
+   "letter": "L2",
+   "index": 6,
+   "sentence": "고을 □리께서도 우리 집안을 잘 보아 주신다 하오니 마음을 놓으시오.",
+   "gold": "나",
+   "expert_evidence": "시대 표기",
+   "candidates": [
+    {
+     "rank": 1,
+     "text": "나",
+     "evidence_type": "시대 표기",
+     "evidence": "옛말 '나리'는 고을 원이나 높은 어른을 이르던 말. 현대어 '어르신·원님'에 해당한다.",
+     "confidence": "높음"
+    },
+    {
+     "rank": 2,
+     "text": "원",
+     "evidence_type": "문맥",
+     "evidence": "'원리'라는 말은 없다.",
+     "confidence": "낮음"
+    },
+    {
+     "rank": 3,
+     "text": "사",
+     "evidence_type": "인명",
+     "evidence": "'사리'는 이 문맥에 맞지 않는다.",
+     "confidence": "낮음"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "L2-B7",
+   "letter": "L2",
+   "index": 7,
+   "sentence": "장인어른 □에 다녀올 일이 있사오니 허락하여 주시오.",
+   "gold": "댁",
+   "expert_evidence": "문맥",
+   "candidates": [
+    {
+     "rank": 1,
+     "text": "댁",
+     "evidence_type": "문맥",
+     "evidence": "'장인어른 댁'은 처가를 이르는 굳은 짝.",
+     "confidence": "높음"
+    },
+    {
+     "rank": 2,
+     "text": "집",
+     "evidence_type": "문맥",
+     "evidence": "뜻은 통하지만 '어른'과 짝지어 '댁'이라 적는 것이 이 시대 관행이다.",
+     "confidence": "중간"
+    },
+    {
+     "rank": 3,
+     "text": "택",
+     "evidence_type": "시대 표기",
+     "evidence": "'택'은 한자어 표기다.",
+     "confidence": "낮음"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "L2-B8",
+   "letter": "L2",
+   "index": 8,
+   "sentence": "여름이 오니 □이 없도록 조심하시오.",
+   "gold": "병",
+   "expert_evidence": "관용구·투식",
+   "candidates": [
+    {
+     "rank": 1,
+     "text": "탈",
+     "evidence_type": "관용구·투식",
+     "evidence": "'탈이 없다'도 쓰지만 이 시기 여름 인사에는 '병'이 더 흔하다.",
+     "confidence": "낮음"
+    },
+    {
+     "rank": 2,
+     "text": "병",
+     "evidence_type": "관용구·투식",
+     "evidence": "'병이 없도록'은 여름 인사 투식.",
+     "confidence": "높음"
+    },
+    {
+     "rank": 3,
+     "text": "고",
+     "evidence_type": "문맥",
+     "evidence": "'고'만으로는 뜻이 서지 않는다.",
+     "confidence": "낮음"
+    }
+   ],
+   "rank": 2
+  },
+  {
+   "id": "L3-B9",
+   "letter": "L3",
+   "index": 9,
+   "sentence": "손자야, 네가 보낸 □지는 잘 받았다. 글씨가 많이 늘었다.",
+   "gold": "편",
+   "expert_evidence": "문맥",
+   "candidates": [
+    {
+     "rank": 1,
+     "text": "편",
+     "evidence_type": "문맥",
+     "evidence": "'보낸 □지'라는 짝으로 '편지'가 바로 드러난다.",
+     "confidence": "높음"
+    },
+    {
+     "rank": 2,
+     "text": "글",
+     "evidence_type": "문맥",
+     "evidence": "'글지'라는 말은 없다.",
+     "confidence": "낮음"
+    },
+    {
+     "rank": 3,
+     "text": "서",
+     "evidence_type": "문맥",
+     "evidence": "'서지'는 뜻이 다르다.",
+     "confidence": "낮음"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "L3-B10",
+   "letter": "L3",
+   "index": 10,
+   "sentence": "네 아버지는 벌□ 서울에 도착하셨다.",
+   "gold": "서",
+   "expert_evidence": "시대 표기",
+   "candidates": [
+    {
+     "rank": 1,
+     "text": "서",
+     "evidence_type": "시대 표기",
+     "evidence": "옛 표기 '벌서'는 현대어 '벌써'. 받침 'ㅆ'이 굳기 전의 표기다.",
+     "confidence": "높음"
+    },
+    {
+     "rank": 2,
+     "text": "써",
+     "evidence_type": "시대 표기",
+     "evidence": "현대 표기. 이 편지의 다른 낱말과 시대가 맞지 않는다.",
+     "confidence": "중간"
+    },
+    {
+     "rank": 3,
+     "text": "선",
+     "evidence_type": "문맥",
+     "evidence": "'벌선'이라는 말은 없다.",
+     "confidence": "낮음"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "L3-B11",
+   "letter": "L3",
+   "index": 11,
+   "sentence": "겨울이 오니 □을 두껍게 입으라.",
+   "gold": "옷",
+   "expert_evidence": "문맥",
+   "candidates": [
+    {
+     "rank": 1,
+     "text": "옷",
+     "evidence_type": "문맥",
+     "evidence": "'입으라'와 짝을 이루는 말은 '옷'.",
+     "confidence": "높음"
+    },
+    {
+     "rank": 2,
+     "text": "겉",
+     "evidence_type": "문맥",
+     "evidence": "'겉'만으로는 '겉옷'이 되어 한 글자로는 어색하다.",
+     "confidence": "낮음"
+    },
+    {
+     "rank": 3,
+     "text": "속",
+     "evidence_type": "문맥",
+     "evidence": "'속'은 '입으라'와 맞지 않는다.",
+     "confidence": "낮음"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "L3-B12",
+   "letter": "L3",
+   "index": 12,
+   "sentence": "내년 봄에는 함께 □에 올라가자.",
+   "gold": "산",
+   "expert_evidence": "문맥",
+   "candidates": [
+    {
+     "rank": 1,
+     "text": "길",
+     "evidence_type": "문맥",
+     "evidence": "'길에 올라가자'도 되지만 '봄'과 '올라가자'에는 '산'이 더 어울린다.",
+     "confidence": "낮음"
+    },
+    {
+     "rank": 2,
+     "text": "들",
+     "evidence_type": "문맥",
+     "evidence": "'들에 올라가자'는 어색하다.",
+     "confidence": "낮음"
+    },
+    {
+     "rank": 3,
+     "text": "산",
+     "evidence_type": "문맥",
+     "evidence": "'봄'·'함께'·'올라가자'가 모두 '산'과 짝을 이룬다.",
+     "confidence": "중간"
+    }
+   ],
+   "rank": 3
+  }
+ ]
+}

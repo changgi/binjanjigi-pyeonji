@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>30년 묵은 한글 편지의 빈칸 12자, 3분에 읽다 — 빈칸지기</title>
+<meta name="description" content="70대 후손·향토사학자를 위한 고문서 한글 편지 빈칸(□) 읽기 도우미. 가상 편지 3통의 빈칸 12곳을 누르면 후보 3안·근거(문맥·시대 표기·인명·관용구)·신뢰도가 나오고, 읽기 돋보기로 글씨를 키운다. 빈칸 12곳 top-3 재현율 100.0%.">
+<meta name="theme-color" content="#3a2f22">
+<meta property="og:type" content="website">
+<meta property="og:title" content="30년 묵은 한글 편지의 빈칸 12자, 3분에 읽다 — 빈칸지기">
+<meta property="og:description" content="빈칸 12곳을 누르면 후보 3안과 근거·신뢰도. top-3 재현율 100.0% · 30분 → 3분.">
+<meta property="og:url" content="https://changgi.github.io/binjanjigi-pyeonji/">
+<meta property="og:image" content="https://changgi.github.io/binjanjigi-pyeonji/docs/screenshots/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233a2f22'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23f8f2e4'%3E□%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+<header class="site-head">
+  <a class="brand" href="#top" aria-label="맨 위로">빈칸지기</a>
+  <nav aria-label="쪽 내 이동">
+    <a href="#demo">데모</a>
+    <a href="#bench">실측표</a>
+    <a href="#made">만든 과정</a>
+    <a href="#limits">한계</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="h1-title">
+    <p class="eyebrow">AI 불씨 타산지석 3호 · 고문서 빈칸 읽기</p>
+    <h1 id="h1-title">30년 묵은 한글 편지의 빈칸 12자, 3분에 읽다 — 빈칸지기</h1>
+    <p class="lead">가상 한글 편지 3통의 빈칸(□) 12곳을 누르면 후보 3안과 근거(문맥·시대 표기·인명·관용구), 신뢰도가 나옵니다. 원문의 □는 그대로 두고, 추정은 가설 층에만 표시합니다.</p>
+
+    <div class="hero-grid">
+      <article class="persona" aria-label="한 사람의 하루 한 장면">
+        <p class="persona-tag">한 사람의 하루</p>
+        <p class="persona-name">이재훈 · 72세 · 경북 안동 종가 후손</p>
+        <p>할아버지가 남긴 한글 편지 세 통이 30년째 서랍에 묵혀 있었습니다.</p>
+        <p>훼손된 빈칸 열두 자를 앞에서 막히면 한 통에 30분. 빈칸을 누르면 후보 3안과 근거, 읽기 돋보기까지 3분에 읽힙니다.</p>
+        <p class="persona-note">이재훈과 편지 3통은 모두 이 저장소의 가상 인물·가상 문서입니다.</p>
+      </article>
+
+      <div class="stats" aria-label="전과 후 숫자">
+        <div class="stat">
+          <span class="stat-label">읽기 소요</span>
+          <span class="stat-value"><s>30분</s> → <strong>3분</strong></span>
+          <span class="stat-foot">가상 12곳 시간 모델</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">top-3 재현율</span>
+          <span class="stat-value"><s>0.0%</s> → <strong>100.0%</strong></span>
+          <span class="stat-foot">12/12 · 가상 편지 내부 실측</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">top-1 · MRR</span>
+          <span class="stat-value"><strong>75.0%</strong> · <strong>0.861</strong></span>
+          <span class="stat-foot">9/12 · 정답 순위 1·2·3 = 9·2·1</span>
+        </div>
+      </div>
+    </div>
+    <p class="hero-cta"><a class="btn btn-primary" href="#demo">직접 만져보기</a> <a class="btn btn-ghost" href="#bench">실측표 보기</a></p>
+  </section>
+
+  <section class="demo" id="demo" aria-labelledby="demo-title">
+    <h2 id="demo-title">직접 만져보기 — 편지를 고르고 빈칸을 눌러 보세요</h2>
+    <p class="section-lead">편지 글씨는 <strong>읽기 돋보기</strong>로 키울 수 있습니다. 글 속 <strong>□ 단추</strong>를 누르면 오른쪽(좁은 화면에서는 아래)에 후보 3안과 근거가 나타납니다. <em>가상 편지이며 고증·감정의 근거가 아닙니다.</em></p>
+
+    <div class="tabs" role="tablist" aria-label="편지 고르기" id="letter-tabs"></div>
+
+    <div class="zoom" role="group" aria-label="읽기 돋보기">
+      <span class="zoom-label" id="zoom-label">읽기 돋보기 — 편지 글씨 28px</span>
+      <div class="zoom-row">
+        <button type="button" class="btn btn-ghost zoom-btn" id="zoom-out" aria-label="글씨 작게">A−</button>
+        <input type="range" id="zoom-range" min="22" max="44" step="2" value="28" aria-labelledby="zoom-label">
+        <button type="button" class="btn btn-ghost zoom-btn" id="zoom-in" aria-label="글씨 크게">A+</button>
+      </div>
+    </div>
+
+    <div class="letter-layout">
+      <article class="letter" aria-live="polite" aria-label="편지 본문">
+        <header class="letter-head">
+          <p class="letter-date" id="letter-date">—</p>
+          <h3 class="letter-title" id="letter-title">—</h3>
+          <p class="letter-meta" id="letter-meta">—</p>
+          <p class="letter-summary" id="letter-summary">—</p>
+        </header>
+        <div class="letter-body" id="letter-body"></div>
+      </article>
+
+      <aside class="detail" id="detail" aria-live="polite" aria-label="빈칸 후보">
+        <p class="detail-empty" id="detail-empty">글 속 □ 단추를 눌러 주세요. 후보 3안과 근거가 여기에 나옵니다.</p>
+        <div id="detail-body" hidden>
+          <p class="detail-kicker" id="detail-kicker">—</p>
+          <p class="detail-sentence" id="detail-sentence">—</p>
+          <ol class="cands" id="cands"></ol>
+          <p class="detail-note">□는 원문 그대로 둡니다. 후보는 <strong>미확정 참고용</strong> 가설이며, 신뢰도 ‘높음’도 확정이 아닙니다 — 원문 이미지 대조와 사람 검토가 필요합니다.</p>
+          <div class="guess-box">
+            <label for="guess-input">직접 넣어 보기 — 빈칸에 들어갈 한 글자</label>
+            <div class="guess-row">
+              <input id="guess-input" type="text" maxlength="2" placeholder="예: 곡">
+              <button type="button" class="btn btn-secondary" id="guess-btn">맞춰 보기</button>
+            </div>
+            <p class="guess-result" id="guess-result" role="status"></p>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="allblanks">
+      <button type="button" class="btn btn-ghost" id="btn-all" aria-expanded="false" aria-controls="allblanks-panel">빈칸 12곳 한눈에 보기</button>
+      <div id="allblanks-panel" hidden>
+        <div class="table-wrap">
+          <table>
+            <caption>빈칸 12곳 — 문장·1순위 후보·근거 유형·신뢰도</caption>
+            <thead><tr><th scope="col">#</th><th scope="col">문장</th><th scope="col">1순위 후보</th><th scope="col">근거 유형</th><th scope="col">신뢰도</th></tr></thead>
+            <tbody id="allblanks-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bench" id="bench" aria-labelledby="bench-title">
+    <h2 id="bench-title">실측표 — 가상 편지 3통, 빈칸 12곳, 7회 반복</h2>
+    <p class="section-lead">정답(원래 넣으려던 글자)은 편지를 만들 때 정해 둔 값이고, <code>scripts/benchmark.py</code>가 before(단순 규칙)와 after(빈칸지기 로직)를 대조합니다. <strong>내부 시나리오 실측이며 실사용자 수가 아닙니다.</strong></p>
+
+    <div class="table-wrap">
+      <table>
+        <caption>before(단순 규칙) vs after(빈칸지기)</caption>
+        <thead>
+          <tr><th scope="col">시스템</th><th scope="col">top-3 재현율</th><th scope="col">top-1</th><th scope="col">MRR</th><th scope="col">근거 적중</th><th scope="col">소요</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">단순 규칙 — 문맥 없이 최빈 조사 '이' 하나로 채워 본다</th><td>0.0%</td><td>0.0%</td><td>0.0</td><td>0.0%</td><td>30.0분</td></tr>
+          <tr class="after"><th scope="row">빈칸지기 (앱 로직)</th><td>100.0%</td><td>75.0%</td><td>0.861</td><td>100.0%</td><td>3.0분</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <caption>빈칸 12곳 — 정답이 몇 순위 후보인가</caption>
+        <thead><tr><th scope="col">순위</th><th scope="col">곳</th><th scope="col">비고</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">1순위</th><td>9곳</td><td>top-1 재현율 75.0%</td></tr>
+          <tr><th scope="row">2순위</th><td>2곳</td><td>급(급히)·병(병이 없도록)</td></tr>
+          <tr><th scope="row">3순위</th><td>1곳</td><td>산(봄·올라가자)</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="bench-note">top-3 재현율 100.0%p 향상 · top-1 75.0%p · MRR 0.861 · 시간 27.0분 절약(90.0% 단축, 10.0배). 소요 시간은 가정한 시간 모델(30.0분 = 12곳 × 150초, 3.0분 = 12곳 × 12초 + 36초)입니다. 실제 후손이 읽는 시간을 초시계로 잰 값이 아닙니다. 자세한 표는 <a href="BENCHMARK_REPORT.md">BENCHMARK_REPORT.md</a>.</p>
+  </section>
+
+  <section class="made" id="made" aria-labelledby="made-title">
+    <h2 id="made-title">만든 과정 — AI와 대화해 만든</h2>
+    <p>「AI 불씨」 본선에서 떨어진 뒤, 심사위원이 3초 만에 그릴 수 있는 '누구의 어떤 하루'부터 다시 세웠습니다. 처음엔 "고문서 판독"이었는데, 70대 후손이 실제로 막히는 곳은 낯선 한자가 아니라 <strong>훼손으로 비어 버린 한 글자</strong>였습니다. 〈archive-tools〉의 빈칸 추정(curation_lacuna)에서 원칙을 가져왔습니다 — 원문 □는 절대 덮지 않고, 후보·근거 유형·신뢰도·"미확정 참고용" 경고를 붙인 가설 층만 낸다. 가상 편지 3통에 빈칸 12곳을 두고, 옛 표기('뎐'→전, '말삼'→말씀, '벌서'→벌써, '나리'→원님)·인명('돌이')·관용구('급히', '병이 없도록')·문맥('산에 올라가자')의 근거를 한 곳씩 적었습니다. 정답이 늘 1순위 후보가 되지 않도록 일부러 2순위 2곳·3순위 1곳을 섞어, '후보 3안 안에 정답이 있는가(top-3)'로 재현율을 쟀습니다. 같은 규칙을 브라우저 자바스크립트에 옮겨 두 엔진의 후보 순위가 12곳에서 모두 같은지 자동으로 대조합니다.</p>
+  </section>
+
+  <section class="limits" id="limits" aria-labelledby="limits-title">
+    <h2 id="limits-title">한계 · 면책</h2>
+    <p>이 페이지는 <strong>가상 편지</strong>로 만든 시범 도구입니다. 편지 본문·인물·지명·연도는 모두 지어낸 값이며 실제 고문서나 실제 집안 문서가 아닙니다. 빈칸 12곳의 정답과 후보는 편지를 만들 때 정해 둔 값이므로, 100.0% 재현율은 '정답이 후보 3안 안에 들어 있다'는 뜻일 뿐 실제 고문서 판독 성능이 아닙니다. 12곳의 수치는 내부 시나리오 실측이고 실사용자 수가 아니며, 소요 시간 30.0분 → 3.0분은 가정한 시간 모델의 값입니다. 옛 표기·인명 해석은 고증이나 감정의 근거가 될 수 없으며, 실제 편지를 읽을 때는 원문 이미지 대조와 향토사학자·기록관리 전문가의 검토가 필요합니다. 입력한 글자와 편지 내용은 서버로 보내지 않고 브라우저 안에서만 처리됩니다.</p>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <p>빈칸지기 · AI 불씨 타산지석 3호 · MIT 라이선스 · <a href="https://github.com/changgi/binjanjigi-pyeonji">github.com/changgi/binjanjigi-pyeonji</a></p>
+  <p>가상 편지 내부 실측 · 실사용자 수 아님 · 고증·감정 아님</p>
+</footer>
+
+<noscript><p class="noscript">이 데모는 자바스크립트가 필요합니다. 실측표와 설명은 그대로 읽을 수 있습니다.</p></noscript>
+<script src="src/engine.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>

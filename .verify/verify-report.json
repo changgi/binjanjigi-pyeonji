@@ -1,0 +1,105 @@
+{
+  "schema": "verify-report.v1",
+  "project": "/workspace/repos/binjanjigi-pyeonji",
+  "name": "binjanjigi-pyeonji",
+  "stack": "static",
+  "started_at": "2026-12-29T16:33:08",
+  "build": [
+    {
+      "command": "python3 -m py_compile scripts/engine_py.py scripts/build_letters.py scripts/benchmark.py scripts/verify_doc_sync.py scripts/make_og.py scripts/check_http.py tests/test_engine.py tests/e2e_ui.py tests/ui_audit.py",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "seconds": 0.032,
+      "timed_out": false,
+      "ok": true
+    }
+  ],
+  "launch": {
+    "command": "python3 -m http.server 8803 --bind 127.0.0.1",
+    "health_url": "http://127.0.0.1:8803/index.html",
+    "ready": true,
+    "ready_ms": 211,
+    "last_error": null
+  },
+  "checks": [
+    {
+      "command": "python3 scripts/check_http.py http://127.0.0.1:8803/ 200",
+      "exit_code": 0,
+      "stdout": "HTTP 200\n",
+      "stderr": "",
+      "seconds": 0.044,
+      "timed_out": false,
+      "name": "index-200",
+      "ok": true,
+      "why": "ok"
+    },
+    {
+      "command": "python3 scripts/check_http.py http://127.0.0.1:8803/src/engine.js 200",
+      "exit_code": 0,
+      "stdout": "HTTP 200\n",
+      "stderr": "",
+      "seconds": 0.043,
+      "timed_out": false,
+      "name": "engine-js-200",
+      "ok": true,
+      "why": "ok"
+    },
+    {
+      "command": "python3 scripts/check_http.py http://127.0.0.1:8803/data/letters.json blanks 12",
+      "exit_code": 0,
+      "stdout": "blanks 12\n",
+      "stderr": "",
+      "seconds": 0.046,
+      "timed_out": false,
+      "name": "blanks-12",
+      "ok": true,
+      "why": "ok"
+    },
+    {
+      "command": "python3 -m unittest discover -s tests -p test_*.py",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "............\n----------------------------------------------------------------------\nRan 12 tests in 0.000s\n\nOK\n",
+      "seconds": 0.034,
+      "timed_out": false,
+      "name": "unit-tests",
+      "ok": true,
+      "why": "ok"
+    },
+    {
+      "command": "python3 scripts/benchmark.py --gate --no-write",
+      "exit_code": 0,
+      "stdout": "\n가상 편지 3통 · 빈칸 12곳 · 7회 반복 · 동일 True\n시스템                                                    top-3 재현율    top-1     MRR    근거 적중       소요\n단순 규칙 — 문맥 없이 현대어 최빈 조사 '이' 하나로 채워 본다                      0.0%     0.0%     0.0     0.0%   30.0분\n빈칸지기 — 빈칸 클릭 → 후보 3안·근거 유형·신뢰도·읽기 돋보기                    100.0%    75.0%   0.861   100.0%    3.0분\n\ntop-3 재현율 100.0%p 향상 · top-1 75.0%p · MRR 0.861 · 시간 27.0분 절약(90.0% 단축, 10.0배)\n※ 가상 편지 내부 실측, 실사용자 수 아님. 시간은 TIME_MODEL 가정 모델값. 고증 아님.\nPASS  편지 3통 · 빈칸 12곳 — 3통 · 12곳\nPASS  after top-3 12/12 — 12/12\nPASS  after top-1 9/12 — 9/12\nPASS  after 근거 12/12 — 12/12\nPASS  before < after 재현율 — 0.0% < 100.0%\nPASS  7회 동일 · 시간 30.0 → 3.0분 — 30.0 → 3.0분\n게이트 6/6 · PASS\n",
+      "stderr": "",
+      "seconds": 0.023,
+      "timed_out": false,
+      "name": "benchmark-gate",
+      "ok": true,
+      "why": "ok"
+    },
+    {
+      "command": "python3 scripts/verify_doc_sync.py --gate",
+      "exit_code": 0,
+      "stdout": "어긋남 0\n",
+      "stderr": "",
+      "seconds": 0.021,
+      "timed_out": false,
+      "name": "doc-sync",
+      "ok": true,
+      "why": "ok"
+    }
+  ],
+  "budgets": {
+    "ready_ms": {
+      "limit": 1500,
+      "measured": 211,
+      "ok": true
+    }
+  },
+  "unmeasured_budgets": [
+    "ci_p90_minutes"
+  ],
+  "verdict": "PASS",
+  "seconds": 0.46
+}
