@@ -131,15 +131,22 @@ def build():
 
 def main() -> int:
     letters, blanks = build()
-    assert len(letters) == 3 and len(blanks) == 12
+    if not (len(letters) == 3 and len(blanks) == 12):
+        raise AssertionError((len(letters), len(blanks)))
     for b in blanks:
-        assert len(b["candidates"]) == 3
-        assert [c["rank"] for c in b["candidates"]] == [1, 2, 3]
-        assert b["rank"] in (1, 2, 3), b["id"]
-        assert b["gold"] in eng.top_k(b, 3), b["id"]
-        assert eng.sorted_candidates(b)[0]["evidence_type"] == b["expert_evidence"], b["id"]
+        if len(b["candidates"]) != 3:
+            raise AssertionError(b["id"])
+        if [c["rank"] for c in b["candidates"]] != [1, 2, 3]:
+            raise AssertionError(b["id"])
+        if b["rank"] not in (1, 2, 3):
+            raise AssertionError(b["id"])
+        if b["gold"] not in eng.top_k(b, 3):
+            raise AssertionError(b["id"])
+        if eng.sorted_candidates(b)[0]["evidence_type"] != b["expert_evidence"]:
+            raise AssertionError(b["id"])
     ev = eng.evaluate(blanks)
-    assert ev["after"]["top_k_hits"] == 12 and ev["after"]["top1_hits"] == 9, ev
+    if not (ev["after"]["top_k_hits"] == 12 and ev["after"]["top1_hits"] == 9):
+        raise AssertionError(ev)
     out = {
         "meta": {
             "title": "빈칸지기 — 가상 한글 편지 3통 · 빈칸 12곳",
