@@ -1,0 +1,127 @@
+{
+ "passed": 24,
+ "total": 24,
+ "all_ok": true,
+ "results": [
+  {
+   "ok": true,
+   "name": "h1 하나",
+   "detail": "1"
+  },
+  {
+   "ok": true,
+   "name": "편지 탭 3개",
+   "detail": "3"
+  },
+  {
+   "ok": true,
+   "name": "첫 편지 빈칸 4곳",
+   "detail": "4"
+  },
+  {
+   "ok": true,
+   "name": "제목 일치",
+   "detail": "30년 묵은 한글 편지의 빈칸 12자, 3분"
+  },
+  {
+   "ok": true,
+   "name": "JS ↔ Python 후보 12곳 일치",
+   "detail": "12/12"
+  },
+  {
+   "ok": true,
+   "name": "L1-B1 후보 3안",
+   "detail": "빈칸 1 / 12 · L1-B1 · ['곡', '감', '갱']"
+  },
+  {
+   "ok": true,
+   "name": "근거 유형·신뢰도 칩",
+   "detail": "근거 · 관용구·투식"
+  },
+  {
+   "ok": true,
+   "name": "활성 빈칸 표시",
+   "detail": "1"
+  },
+  {
+   "ok": true,
+   "name": "직접 넣어 보기 맞춤/틀림",
+   "detail": "후보 1순위에 있는 글자입니다. 근거를 확인해 보세요. / 후보 3안에 없는 글자입니다. 근거를 다시 살펴보세요."
+  },
+  {
+   "ok": true,
+   "name": "L1-B4 후보(정답 2순위)",
+   "detail": "['빨', '급', '속']"
+  },
+  {
+   "ok": true,
+   "name": "편지 2 전환",
+   "detail": "동생에게 보내는 답장"
+  },
+  {
+   "ok": true,
+   "name": "빈칸 번호 이어짐",
+   "detail": "빈칸 5 / 12 · L2-B5"
+  },
+  {
+   "ok": true,
+   "name": "L3-B12 후보(정답 3순위)",
+   "detail": "['길', '들', '산']"
+  },
+  {
+   "ok": true,
+   "name": "읽기 돋보기 28→30→40px",
+   "detail": "30 → 40"
+  },
+  {
+   "ok": true,
+   "name": "빈칸 12곳 표",
+   "detail": "12"
+  },
+  {
+   "ok": true,
+   "name": "390px 가로 넘침 0",
+   "detail": "scrollWidth=390 clientWidth=390"
+  },
+  {
+   "ok": true,
+   "name": "390px 터치 대상 44px 이상",
+   "detail": "0건"
+  },
+  {
+   "ok": true,
+   "name": "390px 편지 글씨 24px 이상",
+   "detail": "28px"
+  },
+  {
+   "ok": true,
+   "name": "390px 페이지 오류 0",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "375px 가로 넘침 0",
+   "detail": "scrollWidth=375 clientWidth=375"
+  },
+  {
+   "ok": true,
+   "name": "375px 터치 대상 44px 이상",
+   "detail": "0건"
+  },
+  {
+   "ok": true,
+   "name": "375px 편지 글씨 24px 이상",
+   "detail": "28px"
+  },
+  {
+   "ok": true,
+   "name": "375px 페이지 오류 0",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "콘솔 오류 0",
+   "detail": ""
+  }
+ ]
+}
