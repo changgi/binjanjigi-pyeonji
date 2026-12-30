@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "_note": "게이트 결함 주입 자기시험 스펙 — binjanjigi-pyeonji. 게이트는 빈칸 추정 평가 엔진 단위 시험(tests/test_engine.py, scripts/engine_py.py — 후보 순위·top-k·MRR).",
+  "root": "..",
+  "timeout": 120,
+  "cases": [
+    {
+      "id": "clean-tests",
+      "why": "망가뜨리지 않은 상태에서 엔진 단위 시험 14개가 초록인가",
+      "mutations": [],
+      "gate": "{py} -m unittest discover -s tests -p \"test_*.py\"",
+      "expect": {
+        "exit": "zero"
+      }
+    },
+    {
+      "id": "topk-truncated",
+      "why": "top-k 가 후보 1개만 돌려주게 되면(top-k 재현율 12/12 붕괴) 단위 시험이 멈추는가",
+      "mutations": [
+        {
+          "file": "scripts/engine_py.py",
+          "find": "    return [c[\"text\"] for c in sorted_candidates(blank)[:k]]",
+          "replace": "    return [c[\"text\"] for c in sorted_candidates(blank)[:1]]"
+        }
+      ],
+      "gate": "{py} -m unittest discover -s tests -p \"test_*.py\"",
+      "expect": {
+        "exit": "nonzero"
+      }
+    },
+    {
+      "id": "candidates-unsorted",
+      "why": "후보를 순위 역순으로 정렬하게 되면(1순위가 바뀜) 단위 시험이 멈추는가",
+      "mutations": [
+        {
+          "file": "scripts/engine_py.py",
+          "find": "    return sorted(blank[\"candidates\"], key=lambda c: c[\"rank\"])",
+          "replace": "    return sorted(blank[\"candidates\"], key=lambda c: -c[\"rank\"])"
+        }
+      ],
+      "gate": "{py} -m unittest discover -s tests -p \"test_*.py\"",
+      "expect": {
+        "exit": "nonzero"
+      }
+    },
+    {
+      "id": "gold-rank-missing",
+      "why": "정답(gold) 순위를 찾지 못하게 되면(topin 적중 0) 단위 시험이 멈추는가",
+      "mutations": [
+        {
+          "file": "scripts/engine_py.py",
+          "find": "        if c[\"text\"] == blank[\"gold\"]:\n            return c[\"rank\"]",
+          "replace": "        if False:\n            return c[\"rank\"]"
+        }
+      ],
+      "gate": "{py} -m unittest discover -s tests -p \"test_*.py\"",
+      "expect": {
+        "exit": "nonzero"
+      }
+    }
+  ]
+}
